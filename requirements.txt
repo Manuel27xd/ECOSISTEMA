@@ -1,0 +1,15 @@
+math
+numpy
+pandas
+matplotlib
+plotly
+scipy
+sympy
+openpyxl
+sqlite3
+fpdf2
+ezdxf
+shapely
+anastruct
+scikit-learn
+streamlit
